@@ -67,8 +67,8 @@ graph TD
 
 1. Loyihani klon qiling:
    ```bash
-   git clone https://github.com/azizbekce/7-topshiriq.git
-   cd 7-topshiriq
+   git clone https://github.com/muhamadovodilbek2-dot/80yetti.git
+   cd 80yetti
    ```
 
 2. Dependency-larni o'rnating:
@@ -105,10 +105,10 @@ Ushbu loyiha Vercel platformasi uchun optimallashtirilgan.
 
 ## ✍️ Muallif
 
-**Azizbekce**
-- **GitHub**: [@azizbekce](https://github.com/azizbekce)
-- **Email**: azizbekce@gmail.com
-- **Hamyon**: `0xA89c45b89b0558e866c5B983E27a61Df6b0FA968`
+**Odilbek**
+- **GitHub**: [@muhamadovodilbek2-dot](https://github.com/muhamadovodilbek2-dot)
+- **Email**: muhamadovodilbek2@gmail.com
+- **Hamyon**: `0x7b6AAE8F15b2C6b6d4F5b1Aa1970639e37b4Bd8A`
 
 ---
 > [!IMPORTANT]

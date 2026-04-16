@@ -95,7 +95,7 @@ export default function Home() {
       </section>
 
       <footer className="container py-10 text-center text-text-secondary border-t border-card-border">
-        <p>&copy; 2026 EduChain. Barcha huquqlar himoyalangan. Azizbekce tomonidan yaratildi.</p>
+        <p>&copy; 2026 EduChain. Barcha huquqlar himoyalangan. Odilbek tomonidan yaratildi.</p>
       </footer>
     </main>
   );

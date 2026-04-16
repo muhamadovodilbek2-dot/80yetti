@@ -1,8 +1,8 @@
 {
-  "name": "educhain",
+  "name": "80yetti",
   "version": "1.0.0",
   "description": "Professional Blockchain Diploma and Certificate Verification System",
-  "author": "azizbekce <azizbekce@gmail.com>",
+  "author": "Odilbek <muhamadovodilbek2@gmail.com>",
   "license": "MIT",
   "private": true,
   "scripts": {
