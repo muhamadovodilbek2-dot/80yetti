@@ -1,6 +1,9 @@
 {
-  "name": "7-topshiriq",
-  "version": "0.1.0",
+  "name": "educhain",
+  "version": "1.0.0",
+  "description": "Professional Blockchain Diploma and Certificate Verification System",
+  "author": "azizbekce <azizbekce@gmail.com>",
+  "license": "MIT",
   "private": true,
   "scripts": {
     "dev": "next dev",
